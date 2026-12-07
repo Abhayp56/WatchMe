@@ -1,34 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E50914,50:8A0710,100:141414&height=230&section=header&text=EUTHOPIAR&fontSize=76&fontColor=ffffff&fontAlignY=38&desc=Movies%20%C2%B7%20Series%20%C2%B7%20Anime%20%E2%80%94%20one%20beautiful%20app&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="Euthopiar banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E50914,50:8A0710,100:141414&height=230&section=header&text=WatchMe&fontSize=76&fontColor=ffffff&fontAlignY=38&desc=Entertainment%20Without%20Limits.&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="WatchMe banner"/>
 
-<img src="screenshots/logo.jpg" width="150" alt="Euthopiar logo" style="border-radius:32px"/>
-
-<a href="https://github.com/TheARCreactorGUY/Euthopiar/releases/latest">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=E50914&center=true&vCenter=true&width=640&lines=Stream+smarter.+Binge+harder.;Netflix-style+UI.+Zero+clutter.;Movies.+Series.+Anime.+One+app.;Plugin+powered+via+Nuvio." alt="Typing animation"/>
+<a href="https://github.com/Abhayp56/WatchMe/releases/latest">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=E50914&center=true&vCenter=true&width=640&lines=Entertainment+Without+Limits.;Movies.+Series.+Anime.+One+app.;Built+for+Android.+Zero+clutter.;Plugin+powered+via+Nuvio." alt="Typing animation"/>
 </a>
 
 <br/>
 
-[![Latest Release](https://img.shields.io/badge/Release-v1.3.1--Stable-E50914?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TheARCreactorGUY/Euthopiar/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-Available-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/TheARCreactorGUY/Euthopiar/releases/latest)
-[![Android TV](https://img.shields.io/badge/Android%20TV-Available-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/TheARCreactorGUY/EuthopiarTV)
+[![Latest Release](https://img.shields.io/badge/Release-v2.0.0-E50914?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhayp56/WatchMe/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-Available-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Abhayp56/WatchMe/releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/TheARCreactorGUY/Euthopiar)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/Abhayp56/WatchMe)
 
 <br/>
 
-![Stars](https://img.shields.io/github/stars/TheARCreactorGUY/Euthopiar?style=flat-square&logo=github&color=E50914&labelColor=141414)
-![Forks](https://img.shields.io/github/forks/TheARCreactorGUY/Euthopiar?style=flat-square&logo=github&color=E50914&labelColor=141414)
-![Downloads](https://img.shields.io/github/downloads/TheARCreactorGUY/Euthopiar/total?style=flat-square&color=E50914&labelColor=141414)
-![Issues](https://img.shields.io/github/issues/TheARCreactorGUY/Euthopiar?style=flat-square&color=E50914&labelColor=141414)
-![Last Commit](https://img.shields.io/github/last-commit/TheARCreactorGUY/Euthopiar?style=flat-square&color=E50914&labelColor=141414)
+![Stars](https://img.shields.io/github/stars/Abhayp56/WatchMe?style=flat-square&logo=github&color=E50914&labelColor=141414)
+![Forks](https://img.shields.io/github/forks/Abhayp56/WatchMe?style=flat-square&logo=github&color=E50914&labelColor=141414)
+![Downloads](https://img.shields.io/github/downloads/Abhayp56/WatchMe/total?style=flat-square&color=E50914&labelColor=141414)
+![Issues](https://img.shields.io/github/issues/Abhayp56/WatchMe?style=flat-square&color=E50914&labelColor=141414)
+![Last Commit](https://img.shields.io/github/last-commit/Abhayp56/WatchMe?style=flat-square&color=E50914&labelColor=141414)
 
 <br/>
 
-[![Download APK](https://img.shields.io/badge/⬇%20%20DOWNLOAD%20APK-E50914?style=for-the-badge&logoColor=white&labelColor=141414)](https://github.com/TheARCreactorGUY/Euthopiar/releases/latest)
-[![All Releases](https://img.shields.io/badge/📦%20%20ALL%20RELEASES-141414?style=for-the-badge&logoColor=white&labelColor=E50914)](https://github.com/TheARCreactorGUY/Euthopiar/releases)
-[![Support](https://img.shields.io/badge/☕%20%20SUPPORT-FFDD00?style=for-the-badge&logoColor=black&labelColor=000000)](https://buymeacoffee.com/TheARCreactorGUY)
+[![Download APK](https://img.shields.io/badge/⬇%20%20DOWNLOAD%20APK-E50914?style=for-the-badge&logoColor=white&labelColor=141414)](https://github.com/Abhayp56/WatchMe/releases/latest)
+[![All Releases](https://img.shields.io/badge/📦%20%20ALL%20RELEASES-141414?style=for-the-badge&logoColor=white&labelColor=E50914)](https://github.com/Abhayp56/WatchMe/releases)
 
 </div>
 
@@ -46,10 +42,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:E50914,100:141414&height=3&section=header" width="100%" alt="divider"/>
 
-## 🎬 What is Euthopiar?
+## 🎬 What is WatchMe?
 
-> **Euthopiar** is a modern, Netflix-style Android app for discovering and watching **movies, TV series and anime**.
-> Dark cinematic design. Huge posters. Buttery navigation. Find something to watch in **seconds**, not minutes.
+> **WatchMe** — *Entertainment Without Limits.*
+> A modern Android app for discovering and watching **movies, TV series and anime** with dark cinematic design, bold posters and smooth navigation. Find something to watch in **seconds**, not minutes.
 
 <table>
 <tr>
@@ -129,7 +125,7 @@ Precision 2.0px Lucide iconography, 3-tier dynamic card scaling (`Compact`, `Bal
 
 ### ✅ Modular & Extensible Architecture
 
-Euthopiar provides a flexible plugin engine supporting custom and community-maintained provider manifests. You can connect your manifest directly within the app:
+WatchMe provides a flexible plugin engine supporting custom and community-maintained provider manifests. You can connect your manifest directly within the app:
 
 **Settings → Plugins → Add Manifest**
 
@@ -137,7 +133,7 @@ Euthopiar provides a flexible plugin engine supporting custom and community-main
 
 ```mermaid
 flowchart LR
-    A([📱 Euthopiar]) -->|configures manifest| B[🔌 Plugin Engine]
+    A([📱 WatchMe]) -->|configures manifest| B[🔌 Plugin Engine]
     B --> C[(🌐 Custom Providers)]
     C -->|metadata & streams| A
     A --> D[▶️ Player]
@@ -153,17 +149,17 @@ flowchart LR
 
 <table>
 <tr>
-<td align="center" width="20%"><h2>1️⃣</h2><sub>Open the <b><a href="https://github.com/TheARCreactorGUY/Euthopiar/releases/latest">Latest Release</a></b></sub></td>
+<td align="center" width="20%"><h2>1️⃣</h2><sub>Open the <b><a href="https://github.com/Abhayp56/WatchMe/releases/latest">Latest Release</a></b></sub></td>
 <td align="center" width="20%"><h2>2️⃣</h2><sub>Download the <b>.apk</b></sub></td>
 <td align="center" width="20%"><h2>3️⃣</h2><sub>Open it & allow <i>“Install from unknown sources”</i></sub></td>
-<td align="center" width="20%"><h2>4️⃣</h2><sub>Launch Euthopiar 🍿</sub></td>
+<td align="center" width="20%"><h2>4️⃣</h2><sub>Launch WatchMe 🍿</sub></td>
 <td align="center" width="20%"><h2>5️⃣</h2><sub>Follow the 3-step setup walkthrough to add plugins 🔌</sub></td>
 </tr>
 </table>
 
 <div align="center">
 
-[![Download Latest](https://img.shields.io/badge/⬇%20%20GET%20v1.3.1--Stable-E50914?style=for-the-badge)](https://github.com/TheARCreactorGUY/Euthopiar/releases/latest)
+[![Download Latest](https://img.shields.io/badge/⬇%20%20GET%20v2.0.0-E50914?style=for-the-badge)](https://github.com/Abhayp56/WatchMe/releases/latest)
 
 </div>
 
@@ -173,16 +169,16 @@ flowchart LR
 
 | Platform | Status |
 |---|---|
-| 📱 **Android Smartphone App** | ✅ **Available now**, [Download](https://github.com/TheARCreactorGUY/Euthopiar/releases/latest) |
-| 📺 **Android TV App** | ✅ **Released & Available now**, [GitHub Repo](https://github.com/TheARCreactorGUY/EuthopiarTV) · [Download TV Release](https://github.com/TheARCreactorGUY/EuthopiarTV/releases/latest) |
+| 📱 **Android Smartphone App** | ✅ **Available now**, [Download](https://github.com/Abhayp56/WatchMe/releases/latest) |
+| 📺 **TV Companion Support** | ✅ **Supported in WatchMe** (LAN discovery, PIN pairing & playback handoff) |
 
 <br/>
 
 ## 🛠️ Build From Source
 
 ```bash
-git clone https://github.com/TheARCreactorGUY/Euthopiar.git
-cd Euthopiar
+git clone https://github.com/Abhayp56/WatchMe.git
+cd WatchMe
 ./gradlew assembleDebug
 ```
 
@@ -211,28 +207,26 @@ cd Euthopiar
 - [x] ▶️ Continue Watching
 - [x] 🔌 Nuvio plugin compatibility
 - [x] 🧭 Interactive guided setup walkthrough & spotlight onboarding
-- [x] ⚡ In-app OTA update notifier & rich changelog viewer
 - [x] ☁️ Trakt.tv & Simkl two-way cloud sync & scrobbling
 - [x] 🎬 Native zero-overlay trailer cinema player
 - [x] 🎨 High-craft Lucide vector design system & Material You monochrome icon
 - [x] 🔑 One-tap Google Cloud Account & real-time cross-device sync
 - [x] 📐 Dynamic 3-tier card scaling & inline IMDb rating badges
-- [x] 📺 **Android TV app** — Released! ([TheARCreactorGUY/EuthopiarTV](https://github.com/TheARCreactorGUY/EuthopiarTV))
-- [x] 📲 **Mobile ↔ Android TV Companion** (Smart Hybrid Handoff, Live D-Pad Remote, Phone Keyboard & Config Push)
+- [x] 📲 **Mobile ↔ TV Companion** (Smart Hybrid Handoff, Live D-Pad Remote, Phone Keyboard & Config Push)
 - [x] 🧹 **Smart Auto-Cache Engine & P2P Stream Control**
 - [ ] 🎨 More themes & customization
-- [ ] 💡 Your idea here, [open an issue](https://github.com/TheARCreactorGUY/Euthopiar/issues)!
+- [ ] 💡 Your idea here, [open an issue](https://github.com/Abhayp56/WatchMe/issues)!
 
 <br/>
 
 ## ❓ FAQ
 
 <details>
-<summary><b>Is Euthopiar free?</b></summary>
+<summary><b>Is WatchMe free?</b></summary>
 
 <br/>
 
-Yes. Free and open source, no strings attached.
+Yes. WatchMe is free to use.
 
 </details>
 
@@ -241,16 +235,16 @@ Yes. Free and open source, no strings attached.
 
 <br/>
 
-Euthopiar works with Nuvio-compatible plugins. Add the manifest link in **Settings → Plugins → Add Manifest**.
+WatchMe works with Nuvio-compatible plugins. Add the manifest link in **Settings → Plugins → Add Manifest**.
 
 </details>
 
 <details>
-<summary><b>Is there an Android TV, iOS or desktop version?</b></summary>
+<summary><b>Is there a TV, iOS or desktop version?</b></summary>
 
 <br/>
 
-**Android** and **[Android TV](https://github.com/TheARCreactorGUY/EuthopiarTV)** are both live! Desktop and iOS are on the roadmap.
+**Android** is available now with built-in **TV Companion** pairing support. iOS and desktop versions are not yet available.
 
 </details>
 
@@ -259,7 +253,7 @@ Euthopiar works with Nuvio-compatible plugins. Add the manifest link in **Settin
 
 <br/>
 
-[Open an issue](https://github.com/TheARCreactorGUY/Euthopiar/issues). Bug reports and feature requests are very welcome.
+[Open an issue](https://github.com/Abhayp56/WatchMe/issues). Bug reports and feature requests are very welcome.
 
 </details>
 
@@ -267,36 +261,20 @@ Euthopiar works with Nuvio-compatible plugins. Add the manifest link in **Settin
 
 ## ⚠️ Disclaimer
 
-> Euthopiar does **not** host or store any media. Content is provided by third-party plugins/sources added by the user. Please respect copyright laws in your country.
+> WatchMe does **not** host or store any media. Content is provided by third-party plugins/sources added by the user. Please respect copyright laws in your country.
 
-> *Euthopiar uses Trakt but is not endorsed or certified by Trakt.*
-
-<br/>
-
-## ☕ Support the Project
-
-Euthopiar is **free and open source**. If you enjoy it, buying me a coffee helps keep the app alive and growing!
-
-<div align="center">
-
-[![Buy Me A Coffee](https://img.shields.io/badge/☕%20%20BUY%20ME%20A%20COFFEE-FFDD00?style=for-the-badge&logoColor=black&labelColor=000000)](https://buymeacoffee.com/TheARCreactorGUY)
-
-<a href="https://buymeacoffee.com/TheARCreactorGUY"><img src="screenshots/bmc-qr.png" width="200" alt="Buy Me A Coffee QR code"/></a>
-
-*Scan the QR code or click the button above.*
-
-</div>
+> *WatchMe uses Trakt but is not endorsed or certified by Trakt.*
 
 <br/>
 
 ## ⭐ Star the Repo
 
-Can't donate? A **star ⭐** is free and helps a ton!
+A **star ⭐** is free and helps support the project!
 
 <div align="center">
 
-<a href="https://star-history.com/#TheARCreactorGUY/Euthopiar&Date">
-  <img src="https://api.star-history.com/svg?repos=TheARCreactorGUY/Euthopiar&type=Date&theme=dark" width="520" alt="Star History Chart"/>
+<a href="https://star-history.com/#Abhayp56/WatchMe&Date">
+  <img src="https://api.star-history.com/svg?repos=Abhayp56/WatchMe&type=Date&theme=dark" width="520" alt="Star History Chart"/>
 </a>
 
 </div>
@@ -305,6 +283,6 @@ Can't donate? A **star ⭐** is free and helps a ton!
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141414,50:8A0710,100:E50914&height=140&section=footer&text=Made%20with%20%E2%9D%A4%EF%B8%8F%20by%20TheARCreactorGUY&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141414,50:8A0710,100:E50914&height=140&section=footer&text=WatchMe%20%E2%80%94%20Entertainment%20Without%20Limits.&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" alt="footer"/>
 
 </div>
